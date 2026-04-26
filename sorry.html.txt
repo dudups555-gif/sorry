@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I'm Sorry ❤️</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6e6;
+            margin-top: 100px;
+        }
+        h1 {
+            color: #d63333;
+        }
+        p {
+            font-size: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+        }
+        #yesBtn {
+            background-color: #28a745;
+            color: white;
+        }
+        #noBtn {
+            background-color: #dc3545;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>I'm Really Sorry 😔</h1>
+    <p>Please forgive me ❤️</p>
+
+    <button id="yesBtn" onclick="forgive()">Yes</button>
+    <button id="noBtn" onmouseover="moveButton()">No</button>
+
+    <script>
+        function forgive() {
+            alert("Thank you! ❤️ You're the best!");
+        }
+
+        function moveButton() {
+            let button = document.getElementById("noBtn");
+            let x = Math.random() * window.innerWidth - 100;
+            let y = Math.random() * window.innerHeight - 50;
+            button.style.left = x + "px";
+            button.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
